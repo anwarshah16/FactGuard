@@ -1,16 +1,31 @@
-<<<<<<< HEAD
-# React + Vite
+# FactGuard: early website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end prototype from 2025 for FactGuard, a project for checking news and claims.
 
-Currently, two official plugins are available:
+**The current version is in [FactGuard-Multilingual-Fake-News-Detection-System](https://github.com/anwarshah16/FactGuard-Multilingual-Fake-News-Detection-System).** That one searches for evidence and shows its sources. The team behind the project is credited there.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+[Open this prototype](https://fact-guard.vercel.app)
 
-## Expanding the ESLint configuration
+## What it is, and what it isn't
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# FactGuard
->>>>>>> 9ba2f413c8e097db78db61c4ab21e35a388cf43b
+This repository holds the design and the screens: home, how it works, about, contact, sign-in and the analysis page.
+
+- **There is no fact-checking behind it.** The analysis page shows the same sample result for any text.
+- Sign-in uses one demo account, set in [`src/context/AuthContext.jsx`](src/context/AuthContext.jsx). Sign-up does not create accounts.
+- Text files can be loaded into the analysis page. PDF files cannot be read yet.
+- The contact form does not send messages.
+
+## Built with
+
+React 19, Vite, Tailwind CSS, React Router and Framer Motion.
+
+## Run it
+
+You need Node.js 20 or newer.
+
+```bash
+git clone https://github.com/anwarshah16/FactGuard.git
+cd FactGuard
+npm ci
+npm run dev
+```
